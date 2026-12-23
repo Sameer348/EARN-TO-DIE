@@ -1,0 +1,15 @@
+@font-face{font-family:Oswald;src:url(oswald.ttf);font-weight:600;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#17130f;color:#f1e8d6;font:17px/1.6 system-ui,sans-serif}
+h1,h2,.plate,.btn{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.15;text-wrap:balance}
+a{color:#ffc21a}a:focus-visible{outline:3px solid #fff;outline-offset:3px}img{max-width:100%;height:auto;display:block}
+.plate{display:inline-block;background:#ffc21a;color:#17130f;border:4px solid #17130f;padding:.1em .45em;transform:rotate(-2deg);text-decoration:none;font-size:1.7rem}.plate b{color:#c3301a}
+header{padding:20px 5vw}footer{display:flex;flex-wrap:wrap;gap:10px 28px;padding:32px 5vw;border-top:2px solid #54483d;margin-top:56px}
+.doc main{max-width:44rem;margin:0 auto;padding:0 5vw}.doc h1{font-size:2.6rem;margin:.6em 0 .2em}.doc h2{color:#ffc21a;font-size:1.35rem;margin:1.6em 0 .2em}.doc p{margin:0}.date{color:#b9ad9a}
+.hero{position:relative;background:#c2523a;border-bottom:14px solid;border-image:repeating-linear-gradient(115deg,#ffc21a 0 22px,#17130f 22px 44px) 14}
+.hero img{width:100%;height:min(74vh,48.83vw);object-fit:cover}
+.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:32px 6vw;align-items:center;padding:48px 5vw;max-width:1200px;margin:auto}
+.intro h1{font-size:clamp(2.1rem,4.6vw,3.6rem);margin:0 0 .3em}.intro p{max-width:34rem;margin:0 0 1em}
+.facts{list-style:none;margin:0;padding:0}.facts li{padding:10px 0;border-bottom:2px solid #54483d}.facts strong{font-family:Oswald;color:#ffc21a;font-size:1.25rem;margin-right:.5em}
+.row{display:grid;grid-template-columns:3fr 2fr;gap:28px 5vw;align-items:center;max-width:1200px;margin:auto;padding:28px 5vw}.row:nth-of-type(even) figure{order:2}
+.row:nth-of-type(even){grid-template-columns:2fr 3fr}figure{margin:0;border:4px solid #54483d}.row h2{font-size:1.9rem;margin:0 0 .3em}.row p{margin:0;color:#d8cdb8}
+@media(max-width:760px){.intro,.row,.row:nth-of-type(even){grid-template-columns:1fr}.row:nth-of-type(even) figure{order:0}}
